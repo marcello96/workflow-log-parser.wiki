@@ -1,4 +1,11 @@
 # Log examples
+
+Identifiers:
+* `hyperflowId` - eg. _HbD2SFH5_
+* `workflowId` - eg. _HbD2SFH5-16_
+* `jobId` - eg. _HbD2SFH5-16-44_
+
+
 ## Job descriptions
 ```json
 {
