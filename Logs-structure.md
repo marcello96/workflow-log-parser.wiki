@@ -87,10 +87,10 @@ Two types of metrics (values for key `parameter`):
 
 ### Events
 Possible values for events:
-* handlerStart
-* jobStart
-* jobEnd
-* handlerEnd
+* `handlerStart`
+* `jobStart`
+* `jobEnd`
+* `handlerEnd`
 
 ```json
 {
